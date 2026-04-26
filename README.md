@@ -1,2 +1,2 @@
 # NEXUS-ACADEMY
-Sistema de gestión académica en C++ con base de datos SQL.
+Sistema de gestión académica en C++ conectado a MySQL.
